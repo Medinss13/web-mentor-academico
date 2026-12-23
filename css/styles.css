@@ -2281,32 +2281,3 @@ html {
   transform: translate(-50%, -50%) scale(1.12);
   background: var(--color-accent);
 }
-
-/* --- Financiación pública (FSE+): banda blanca al final del footer --- */
-/* El emblema de la UE no puede ser más pequeño que el otro logo, ni en alto ni en ancho. */
-.footer__ajut {
-  background-color: var(--color-white);
-  padding: 32px 0;
-  text-align: center;
-}
-
-.footer__ajut-logos {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 24px 56px;
-}
-
-.footer__ajut-logos img {
-  width: 260px;
-  height: auto;
-}
-
-.footer__ajut p {
-  max-width: 720px;
-  margin: 24px auto 0;
-  color: #333;
-  font-size: 0.85rem;
-  line-height: 1.6;
-}
